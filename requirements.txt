@@ -1,0 +1,9 @@
+scikit-learn
+# Existing serialized artifacts require this pandas/NumPy compatibility pair.
+pandas==1.5.3
+numpy==1.26.4
+PyYAML
+streamlit
+scipy
+six
+-e .
